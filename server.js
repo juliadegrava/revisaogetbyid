@@ -31,7 +31,7 @@ app.get("/bruxos/nome/:nome", (req,res) => {
     let nome = req.params.nome;
     nome = nome.toLowerCase();
 
-    const nomesFiltrados = bruxos.filter(b => b.nome.toLowerCase.includes(nome));
+    const nomesFiltrados = bruxos.filter(b => b.nome.toLowerCase().includes(nome));
 
     if (nomesFiltrados) {
         res.status(200).json(nomesFiltrados)
